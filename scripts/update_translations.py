@@ -405,6 +405,7 @@ footer{{border-top:1px solid var(--line);margin-top:52px;padding:30px 0 48px;col
 <a class="brand" href="/">♦ RED BLOOD JOURNAL 🌊</a>
 <nav class="links"><a href="/">English</a><a href="/es/">Español</a><a href="/fa/">فارسی</a><a href="/zh-cn/">简体中文</a><a href="/ar/">العربية</a></nav>
 </div></header>
+<nav class="rbj-global-links" aria-label="Site navigation" style="display:flex;flex-wrap:wrap;gap:8px 16px;padding:10px 14px;margin:auto;max-width:1180px;font-size:13px;color:inherit;border-bottom:1px solid var(--line,#3A3A3A)"><a href="/">Home</a> <a href="/#latest">Latest</a> <a href="/#categories">Categories</a> <a href="/#library">All Reports</a> <a href="/#start">Start Here</a> <a href="/courses/">Courses</a> <a href="/music/">Music</a> <a href="/polls/">Polls</a> <a href="/#languages">Languages</a> <a href="/about/">About</a> <a href="/contact/">Contact</a></nav>
 <main class="container">
 <section class="hero">
 <div class="kicker">🩸 REDBLOODJOURNAL.COM</div>
@@ -477,6 +478,7 @@ header{{border-bottom:1px solid #3A3A3A;padding:18px 0}}nav{{display:flex;gap:16
 <body>
 <header><div class="wrap"><a href="/"><strong>♦ RED BLOOD JOURNAL 🌊</strong></a>
 <nav><a href="/">English</a><a href="/es/">Español</a><a href="/fa/">فارسی</a><a href="/zh-cn/">简体中文</a><a href="/ar/">العربية</a></nav></div></header>
+<nav class="rbj-global-links" aria-label="Site navigation" style="display:flex;flex-wrap:wrap;gap:8px 16px;padding:10px 14px;margin:auto;max-width:1180px;font-size:13px;color:inherit;border-bottom:1px solid var(--line,#3A3A3A)"><a href="/">Home</a> <a href="/#latest">Latest</a> <a href="/#categories">Categories</a> <a href="/#library">All Reports</a> <a href="/#start">Start Here</a> <a href="/courses/">Courses</a> <a href="/music/">Music</a> <a href="/polls/">Polls</a> <a href="/#languages">Languages</a> <a href="/about/">About</a> <a href="/contact/">Contact</a></nav>
 <main class="wrap"><section class="hero"><h1>{lang['name']}</h1><p>{lang['intro']}</p></section>
 <img class="lang-cover" src="{lang['image']}" alt="{lang['name']} — Red Blood Journal" loading="eager" decoding="async">
 {''.join(cards) if cards else '<p>No translations published yet.</p>'}

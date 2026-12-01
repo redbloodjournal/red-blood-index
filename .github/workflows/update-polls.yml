@@ -1,0 +1,40 @@
+name: Update community polls and navigation
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - polls.json
+      - scripts/update_poll_pages.py
+      - .github/workflows/update-polls.yml
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: rbj-poll-pages
+  cancel-in-progress: false
+
+jobs:
+  update-polls:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Refresh poll cards and site navigation
+        run: python scripts/update_poll_pages.py
+      - name: Commit only changed HTML pages
+        run: |
+          git add -- '*.html'
+          if git diff --cached --quiet; then
+            echo "No page changes."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Sync community polls and navigation across site"
+          git pull --rebase origin main
+          git push origin main

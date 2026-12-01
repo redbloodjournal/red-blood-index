@@ -35,3 +35,7 @@ h1{font-size:clamp(42px,6.7vw,78px);line-height:.98;letter-spacing:-.045em;margi
 .backrow{display:flex;justify-content:space-between;gap:14px;align-items:center;padding:28px 0 0}.back{color:var(--gold);font-weight:700}
 footer{border-top:1px solid var(--line);padding:34px 0 50px;color:var(--muted)}.foot{display:flex;justify-content:space-between;gap:22px;flex-wrap:wrap}
 @media(max-width:760px){.grid{grid-template-columns:1fr}.navlinks{display:none}.searchbar{grid-template-columns:1fr}.hero{padding-top:48px}}
+
+/* Allow navigation links to remain accessible on small screens. */
+.navlinks{overflow-x:auto;white-space:nowrap;min-width:0;scrollbar-width:thin}
+@media(max-width:760px){.nav{height:auto;min-height:68px;flex-wrap:wrap;padding:10px 0}.navlinks{display:flex;width:100%;margin-left:0;padding-bottom:4px}}
