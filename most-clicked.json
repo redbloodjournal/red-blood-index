@@ -1,31 +1,104 @@
 {
   "label": "Most Clicked Reports",
-  "period": "Aug 1–28, 2026",
+  "period": "2026-08-01 through yesterday (GA4 property time) • refreshed 2026-12-12 06:20 UTC",
   "source": "Google Analytics 4 outbound click events",
-  "total_report_clicks": 93,
+  "updated_at": "2026-12-12T06:20:16.668991+00:00",
+  "total_report_clicks": 307,
   "reports": [
     {
       "url": "https://redblood.win/p/1607-death-is-not-destruction-only",
-      "clicks": 5
+      "clicks": 10
     },
     {
       "url": "https://redblood.win/p/1357-the-language-of-hidden-symbols",
+      "clicks": 9
+    },
+    {
+      "url": "https://redblood.win/p/1272-the-disappearing-independent",
+      "clicks": 7
+    },
+    {
+      "url": "https://redblood.win/p/1080-the-purpose-protocol",
+      "clicks": 6
+    },
+    {
+      "url": "https://redblood.win/p/1302-the-blood-label-illusion-part",
+      "clicks": 5
+    },
+    {
+      "url": "https://redblood.win/p/1714-the-never-ending-journey-of",
+      "clicks": 5
+    },
+    {
+      "url": "https://redblood.win/p/1216-the-other-side-of-the-egg",
       "clicks": 4
+    },
+    {
+      "url": "https://redblood.win/p/1713-why-the-ocean-created-the-waves",
+      "clicks": 4
+    },
+    {
+      "url": "https://redblood.win/p/2026082508-you-could-see-the-year",
+      "clicks": 4
+    },
+    {
+      "url": "https://redblood.win/p/1304-two-mirrors-one-ocean",
+      "clicks": 3
     },
     {
       "url": "https://redblood.win/p/1364-the-university-never-becomes",
       "clicks": 3
     },
     {
-      "url": "https://redblood.win/p/2026082508-you-could-see-the-year",
+      "url": "https://redblood.win/p/1393-the-father-who-never-was",
       "clicks": 3
     },
     {
-      "url": "https://redblood.win/p/1302-the-blood-label-illusion-part",
+      "url": "https://redblood.win/p/1641-the-trump-mirror-when-hope-is",
+      "clicks": 3
+    },
+    {
+      "url": "https://redblood.win/p/2026081803-we-sheep-apologize-to",
+      "clicks": 3
+    },
+    {
+      "url": "https://redblood.win/p/2026082105-what-if-we-are-civilization",
+      "clicks": 3
+    },
+    {
+      "url": "https://redblood.win/p/2026082805-knowing-the-door-is-open",
+      "clicks": 3
+    },
+    {
+      "url": "https://redblood.win/p/2026090103-the-complete-philosophy",
+      "clicks": 3
+    },
+    {
+      "url": "https://redblood.win/p/2026090403-the-phd-in-life-what-if",
+      "clicks": 3
+    },
+    {
+      "url": "https://redblood.win/p/2026090601-the-war-is-becoming-a",
+      "clicks": 3
+    },
+    {
+      "url": "https://redblood.win/p/2026090602-two-trees-two-windows",
+      "clicks": 3
+    },
+    {
+      "url": "https://redblood.win/p/2026090902-sex-is-not-the-destination",
+      "clicks": 3
+    },
+    {
+      "url": "https://redblood.win/p/balochistan-the-emerging-front-the",
+      "clicks": 3
+    },
+    {
+      "url": "https://redblood.win/p/1290-the-ocean-conversation",
       "clicks": 2
     },
     {
-      "url": "https://redblood.win/p/1304-two-mirrors-one-ocean",
+      "url": "https://redblood.win/p/1333-the-indoctrinated-brain-memory",
       "clicks": 2
     },
     {
@@ -34,6 +107,10 @@
     },
     {
       "url": "https://redblood.win/p/1343-the-ocean-of-love-and-positivity",
+      "clicks": 2
+    },
+    {
+      "url": "https://redblood.win/p/1365-the-missing-subject-in-the-university",
       "clicks": 2
     },
     {
@@ -53,6 +130,10 @@
       "clicks": 2
     },
     {
+      "url": "https://redblood.win/p/1707-why-america-borrows-its-own",
+      "clicks": 2
+    },
+    {
       "url": "https://redblood.win/p/1711-the-only-investment-that-can",
       "clicks": 2
     },
@@ -61,11 +142,15 @@
       "clicks": 2
     },
     {
+      "url": "https://redblood.win/p/1836-when-material-becomes-the-highest",
+      "clicks": 2
+    },
+    {
       "url": "https://redblood.win/p/1911-when-doing-the-right-thing-becomes",
       "clicks": 2
     },
     {
-      "url": "https://redblood.win/p/2026081803-we-sheep-apologize-to",
+      "url": "https://redblood.win/p/2026081702-leave-something-good-in",
       "clicks": 2
     },
     {
@@ -73,11 +158,19 @@
       "clicks": 2
     },
     {
+      "url": "https://redblood.win/p/2026081903-when-the-driver-takes",
+      "clicks": 2
+    },
+    {
       "url": "https://redblood.win/p/2026082007-after-syria-is-iraq-next",
       "clicks": 2
     },
     {
-      "url": "https://redblood.win/p/2026082105-what-if-we-are-civilization",
+      "url": "https://redblood.win/p/2026082012-sigheh-see-gheh-when-religion",
+      "clicks": 2
+    },
+    {
+      "url": "https://redblood.win/p/2026082017-what-happens-to-a-regime",
       "clicks": 2
     },
     {
@@ -85,7 +178,103 @@
       "clicks": 2
     },
     {
+      "url": "https://redblood.win/p/2026082404-the-machine-that-outlives",
+      "clicks": 2
+    },
+    {
+      "url": "https://redblood.win/p/2026082505-the-machine-does-not-own",
+      "clicks": 2
+    },
+    {
+      "url": "https://redblood.win/p/2026083003-the-man-before-the-monster",
+      "clicks": 2
+    },
+    {
+      "url": "https://redblood.win/p/2026083101-whoever-defines-the-invisible",
+      "clicks": 2
+    },
+    {
+      "url": "https://redblood.win/p/2026090206-you-know-less-about-your",
+      "clicks": 2
+    },
+    {
+      "url": "https://redblood.win/p/2026090503-the-pothole-test-why-are",
+      "clicks": 2
+    },
+    {
+      "url": "https://redblood.win/p/2026090804-new-york-is-opening-the",
+      "clicks": 2
+    },
+    {
+      "url": "https://redblood.win/p/2026091102-when-does-a-wave-remember",
+      "clicks": 2
+    },
+    {
+      "url": "https://redblood.win/p/2026091204-the-fox-behind-the-curtain",
+      "clicks": 2
+    },
+    {
+      "url": "https://redblood.win/p/2026091205-the-ai-data-center-war",
+      "clicks": 2
+    },
+    {
+      "url": "https://redblood.win/p/2026091502-the-500-billion-miscalculation",
+      "clicks": 2
+    },
+    {
+      "url": "https://redblood.win/p/2026091603-the-upside-down-jesus",
+      "clicks": 2
+    },
+    {
+      "url": "https://redblood.win/p/2026091605-after-you-investigate",
+      "clicks": 2
+    },
+    {
+      "url": "https://redblood.win/p/2026092301-life-as-the-souls-diagnostic",
+      "clicks": 2
+    },
+    {
+      "url": "https://redblood.win/p/2026092604-a-seat-without-a-voice",
+      "clicks": 2
+    },
+    {
+      "url": "https://redblood.win/p/2026092904-self-government-begins",
+      "clicks": 2
+    },
+    {
+      "url": "https://redblood.win/p/2026100401-thirty-two-minutes-beyond",
+      "clicks": 2
+    },
+    {
+      "url": "https://redblood.win/p/9b6",
+      "clicks": 2
+    },
+    {
+      "url": "https://redblood.win/p/follow-the-money-who-financed-chinas",
+      "clicks": 2
+    },
+    {
+      "url": "https://redblood.win/p/no-throne-can-own-my-soul-pop-funk",
+      "clicks": 2
+    },
+    {
+      "url": "https://redblood.win/p/spiritual-intelligence-oversight",
+      "clicks": 2
+    },
+    {
+      "url": "https://redblood.win/p/tesla-rocket-roadster-pushes-human",
+      "clicks": 2
+    },
+    {
       "url": "https://redblood.win/p/the-doctor-who-healed-with-faith-b4c",
+      "clicks": 2
+    },
+    {
+      "url": "https://redblood.win/p/the-good-cop-the-bad-cop-and-the",
+      "clicks": 2
+    },
+    {
+      "url": "https://redblood.win/p/the-rope-was-never-connected",
       "clicks": 2
     },
     {
@@ -93,39 +282,19 @@
       "clicks": 2
     },
     {
-      "url": "https://open.substack.com/pub/redbloodmyblood/p/2026081413-the-domestic-kneecapping?utm_source=podca",
+      "url": "https://redblood.win/p/0993-the-film-that-calls-itself-real",
       "clicks": 1
     },
     {
-      "url": "https://open.substack.com/pub/redbloodmyblood/p/2026081705-when-survival-self-interest?utm_source=po",
+      "url": "https://redblood.win/p/1057-the-entry-into-the-vehicle",
       "clicks": 1
     },
     {
-      "url": "https://open.substack.com/pub/redbloodmyblood/p/2026081901-the-tahoe-beside-you-may?utm_source=podca",
+      "url": "https://redblood.win/p/1151-the-children-of-inner-light",
       "clicks": 1
     },
     {
-      "url": "https://open.substack.com/pub/redbloodmyblood/p/2026082204-when-the-sinus-infection?utm_source=podca",
-      "clicks": 1
-    },
-    {
-      "url": "https://open.substack.com/pub/redbloodmyblood/p/2026082303-economic-d-day-washington?utm_source=podc",
-      "clicks": 1
-    },
-    {
-      "url": "https://open.substack.com/pub/redbloodmyblood/p/2026082604-the-mountain-broke-before?utm_source=podc",
-      "clicks": 1
-    },
-    {
-      "url": "https://open.substack.com/pub/redbloodmyblood/p/2026082707-when-the-world-begins?utm_source=podcast-",
-      "clicks": 1
-    },
-    {
-      "url": "https://redblood.win/p/1080-the-purpose-protocol",
-      "clicks": 1
-    },
-    {
-      "url": "https://redblood.win/p/1216-the-other-side-of-the-egg",
+      "url": "https://redblood.win/p/1249-the-school-of-life",
       "clicks": 1
     },
     {
@@ -133,11 +302,15 @@
       "clicks": 1
     },
     {
-      "url": "https://redblood.win/p/1290-the-ocean-conversation",
+      "url": "https://redblood.win/p/1294-the-mirror-of-trump",
       "clicks": 1
     },
     {
-      "url": "https://redblood.win/p/1333-the-indoctrinated-brain-memory",
+      "url": "https://redblood.win/p/1298-the-ledger-the-ratlines-and",
+      "clicks": 1
+    },
+    {
+      "url": "https://redblood.win/p/1299-the-blood-label-illusion-when",
       "clicks": 1
     },
     {
@@ -153,11 +326,11 @@
       "clicks": 1
     },
     {
-      "url": "https://redblood.win/p/1365-the-missing-subject-in-the-university",
+      "url": "https://redblood.win/p/1372-the-ocean-of-love-is-at-home",
       "clicks": 1
     },
     {
-      "url": "https://redblood.win/p/1372-the-ocean-of-love-is-at-home",
+      "url": "https://redblood.win/p/1389-the-price-of-living-a-hypothesis",
       "clicks": 1
     },
     {
@@ -165,7 +338,39 @@
       "clicks": 1
     },
     {
+      "url": "https://redblood.win/p/1438-could-modern-artificial-intelligence",
+      "clicks": 1
+    },
+    {
+      "url": "https://redblood.win/p/1445-the-irgc-after-khamenei-the",
+      "clicks": 1
+    },
+    {
       "url": "https://redblood.win/p/1475-the-doctor-who-challenged-medical",
+      "clicks": 1
+    },
+    {
+      "url": "https://redblood.win/p/1476-preventive-medicine-vs-treatment",
+      "clicks": 1
+    },
+    {
+      "url": "https://redblood.win/p/1477-covid-19-neuroinflammation-and",
+      "clicks": 1
+    },
+    {
+      "url": "https://redblood.win/p/1500-the-fantastic-life-are-we-awake",
+      "clicks": 1
+    },
+    {
+      "url": "https://redblood.win/p/1525-when-money-becomes-god",
+      "clicks": 1
+    },
+    {
+      "url": "https://redblood.win/p/1547-the-great-distraction",
+      "clicks": 1
+    },
+    {
+      "url": "https://redblood.win/p/1608-usiran-relations-and-strategic",
       "clicks": 1
     },
     {
@@ -173,7 +378,31 @@
       "clicks": 1
     },
     {
+      "url": "https://redblood.win/p/1610-money-as-a-destination-or-money",
+      "clicks": 1
+    },
+    {
+      "url": "https://redblood.win/p/1611-trump-accounts-who-benefits",
+      "clicks": 1
+    },
+    {
       "url": "https://redblood.win/p/1664-when-the-chessboard-speaks",
+      "clicks": 1
+    },
+    {
+      "url": "https://redblood.win/p/1668-the-conscience-they-could-not",
+      "clicks": 1
+    },
+    {
+      "url": "https://redblood.win/p/1670-the-rothschild-formula",
+      "clicks": 1
+    },
+    {
+      "url": "https://redblood.win/p/1805-trumpmania",
+      "clicks": 1
+    },
+    {
+      "url": "https://redblood.win/p/1814-the-drivers-algorithm-survival",
       "clicks": 1
     },
     {
@@ -181,7 +410,7 @@
       "clicks": 1
     },
     {
-      "url": "https://redblood.win/p/1836-when-material-becomes-the-highest",
+      "url": "https://redblood.win/p/2003-when-growth-begins-to-consume",
       "clicks": 1
     },
     {
@@ -189,23 +418,23 @@
       "clicks": 1
     },
     {
-      "url": "https://redblood.win/p/2026081702-leave-something-good-in",
+      "url": "https://redblood.win/p/2026062801-the-father-who-never-was",
       "clicks": 1
     },
     {
-      "url": "https://redblood.win/p/2026081903-when-the-driver-takes",
+      "url": "https://redblood.win/p/2026081607-washington-went-looking",
       "clicks": 1
     },
     {
-      "url": "https://redblood.win/p/2026082012-sigheh-see-gheh-when-religion",
+      "url": "https://redblood.win/p/2026082013-dubai-was-irans-economic",
       "clicks": 1
     },
     {
-      "url": "https://redblood.win/p/2026082017-what-happens-to-a-regime",
+      "url": "https://redblood.win/p/2026082204-when-the-sinus-infection",
       "clicks": 1
     },
     {
-      "url": "https://redblood.win/p/2026082404-the-machine-that-outlives",
+      "url": "https://redblood.win/p/2026082214-is-iran-burning-its-own",
       "clicks": 1
     },
     {
@@ -237,11 +466,167 @@
       "clicks": 1
     },
     {
+      "url": "https://redblood.win/p/2026083103-from-petition-to-power",
+      "clicks": 1
+    },
+    {
+      "url": "https://redblood.win/p/2026083104-the-respectability-shield",
+      "clicks": 1
+    },
+    {
+      "url": "https://redblood.win/p/2026090201-the-man-who-used-to-bet",
+      "clicks": 1
+    },
+    {
+      "url": "https://redblood.win/p/2026090205-a-state-is-not-an-individual",
+      "clicks": 1
+    },
+    {
+      "url": "https://redblood.win/p/2026090304-iran-says-it-has-a-gasoline",
+      "clicks": 1
+    },
+    {
+      "url": "https://redblood.win/p/2026090501-ali-al-taher-has-fallen",
+      "clicks": 1
+    },
+    {
+      "url": "https://redblood.win/p/2026090701-what-if-the-rope-was-never",
+      "clicks": 1
+    },
+    {
+      "url": "https://redblood.win/p/2026090703-the-line-was-never-the",
+      "clicks": 1
+    },
+    {
+      "url": "https://redblood.win/p/2026090705-iran-has-not-run-out-of",
+      "clicks": 1
+    },
+    {
+      "url": "https://redblood.win/p/2026090801-we-had-high-hopes-for",
+      "clicks": 1
+    },
+    {
+      "url": "https://redblood.win/p/2026090903-october-7-revisited",
+      "clicks": 1
+    },
+    {
+      "url": "https://redblood.win/p/2026091002-what-really-happened-with",
+      "clicks": 1
+    },
+    {
+      "url": "https://redblood.win/p/2026091004-maybe-the-invisible-world",
+      "clicks": 1
+    },
+    {
+      "url": "https://redblood.win/p/2026091203-before-religion-became",
+      "clicks": 1
+    },
+    {
+      "url": "https://redblood.win/p/2026091401-the-government-changes",
+      "clicks": 1
+    },
+    {
+      "url": "https://redblood.win/p/2026091402-when-the-ruled-stop-obeying",
+      "clicks": 1
+    },
+    {
+      "url": "https://redblood.win/p/2026091501-maybe-awakening-is-not",
+      "clicks": 1
+    },
+    {
+      "url": "https://redblood.win/p/2026091703-one-life-one-purpose-one",
+      "clicks": 1
+    },
+    {
+      "url": "https://redblood.win/p/2026091705-when-a-real-question-gets",
+      "clicks": 1
+    },
+    {
+      "url": "https://redblood.win/p/2026091902-when-national-security",
+      "clicks": 1
+    },
+    {
+      "url": "https://redblood.win/p/2026091903-the-secret-that-is-only",
+      "clicks": 1
+    },
+    {
+      "url": "https://redblood.win/p/2026092202-iran-was-given-two-futures",
+      "clicks": 1
+    },
+    {
+      "url": "https://redblood.win/p/2026092204-the-innocence-you-earn",
+      "clicks": 1
+    },
+    {
+      "url": "https://redblood.win/p/2026092205-what-if-the-person-at",
+      "clicks": 1
+    },
+    {
+      "url": "https://redblood.win/p/2026092206-iran-said-it-does-not",
+      "clicks": 1
+    },
+    {
+      "url": "https://redblood.win/p/2026092403-mohsen-rezaei-from-revolutionary",
+      "clicks": 1
+    },
+    {
+      "url": "https://redblood.win/p/2026092605-the-exception-in-the-mirror",
+      "clicks": 1
+    },
+    {
+      "url": "https://redblood.win/p/2026092701-when-the-law-changes-depending",
+      "clicks": 1
+    },
+    {
+      "url": "https://redblood.win/p/2026100304-the-regime-is-fighting",
+      "clicks": 1
+    },
+    {
+      "url": "https://redblood.win/p/2026100305-when-the-body-sleeps-the",
+      "clicks": 1
+    },
+    {
+      "url": "https://redblood.win/p/2026100501-religion-is-the-first",
+      "clicks": 1
+    },
+    {
+      "url": "https://redblood.win/p/2677-the-fauci-investigation-expands",
+      "clicks": 1
+    },
+    {
       "url": "https://redblood.win/p/2e0",
       "clicks": 1
     },
     {
       "url": "https://redblood.win/p/327",
+      "clicks": 1
+    },
+    {
+      "url": "https://redblood.win/p/523",
+      "clicks": 1
+    },
+    {
+      "url": "https://redblood.win/p/behind-the-play-button",
+      "clicks": 1
+    },
+    {
+      "url": "https://redblood.win/p/behind-the-veil-who-wrote-history",
+      "clicks": 1
+    },
+    {
+      "url": "https://redblood.win/p/finding-yourself-through-purpose-e86",
+      "clicks": 1
+    },
+    {
+      "url": "https://redblood.win/p/sanctioned-in-the-name-of-freedom",
+      "clicks": 1
+    },
+    {
+      "url": "https://redblood.win/p/step-12-of-12-becoming-who-you-were",
+      "clicks": 1
+    },
+    {
+      "url": "https://redblood.win/p/stop-decorating-your-prison-cell",
       "clicks": 1
     },
     {
@@ -253,11 +638,127 @@
       "clicks": 1
     },
     {
+      "url": "https://redblood.win/p/the-economy-of-permanent-conflict",
+      "clicks": 1
+    },
+    {
+      "url": "https://redblood.win/p/the-empire-of-mistakes",
+      "clicks": 1
+    },
+    {
+      "url": "https://redblood.win/p/the-exhaustion-of-freedom",
+      "clicks": 1
+    },
+    {
+      "url": "https://redblood.win/p/the-fabian-tortoise-how-rising-consumer",
+      "clicks": 1
+    },
+    {
+      "url": "https://redblood.win/p/the-freedom-paradox-when-human-intelligence",
+      "clicks": 1
+    },
+    {
+      "url": "https://redblood.win/p/the-freedom-they-keep-promising-a",
+      "clicks": 1
+    },
+    {
       "url": "https://redblood.win/p/the-golden-egg-lie",
       "clicks": 1
     },
     {
+      "url": "https://redblood.win/p/the-houthis-are-not-the-story-the",
+      "clicks": 1
+    },
+    {
+      "url": "https://redblood.win/p/the-individual-who-no-longer-needs",
+      "clicks": 1
+    },
+    {
+      "url": "https://redblood.win/p/the-inventor-the-actor-and-the-theater",
+      "clicks": 1
+    },
+    {
+      "url": "https://redblood.win/p/the-lost-ghosts-the-graveyard-of",
+      "clicks": 1
+    },
+    {
+      "url": "https://redblood.win/p/the-magicians-two-hands-while-washington",
+      "clicks": 1
+    },
+    {
+      "url": "https://redblood.win/p/the-new-lie-detector-when-artificial",
+      "clicks": 1
+    },
+    {
+      "url": "https://redblood.win/p/the-other-hand-version-1",
+      "clicks": 1
+    },
+    {
+      "url": "https://redblood.win/p/the-other-hand-version-2",
+      "clicks": 1
+    },
+    {
+      "url": "https://redblood.win/p/the-owners-manual-we-never-received",
+      "clicks": 1
+    },
+    {
+      "url": "https://redblood.win/p/the-persian-mafia",
+      "clicks": 1
+    },
+    {
+      "url": "https://redblood.win/p/the-price-of-being-allowed-to-rise",
+      "clicks": 1
+    },
+    {
       "url": "https://redblood.win/p/the-quiet-curriculum-of-life",
+      "clicks": 1
+    },
+    {
+      "url": "https://redblood.win/p/the-ship-of-humanity-and-the-mad",
+      "clicks": 1
+    },
+    {
+      "url": "https://redblood.win/p/the-sky-our-children-may-never-know",
+      "clicks": 1
+    },
+    {
+      "url": "https://redblood.win/p/the-theater-of-power",
+      "clicks": 1
+    },
+    {
+      "url": "https://redblood.win/p/the-throne-as-theater-what-my-father",
+      "clicks": 1
+    },
+    {
+      "url": "https://redblood.win/p/the-time-traveler",
+      "clicks": 1
+    },
+    {
+      "url": "https://redblood.win/p/the-universal-income-trap-when-the",
+      "clicks": 1
+    },
+    {
+      "url": "https://redblood.win/p/the-war-on-light-how-governments",
+      "clicks": 1
+    },
+    {
+      "url": "https://redblood.win/p/turn-the-other-cheek-as-behavioral",
+      "clicks": 1
+    },
+    {
+      "url": "https://redblood.win/p/when-the-theater-owner-controls-the",
+      "clicks": 1
+    },
+    {
+      "url": "https://redblood.win/p/who-is-manufacturing-the-crisis-nationalism",
+      "clicks": 1
+    },
+    {
+      "url": "https://redblood.win/p/who-owns-the-future-of-the-middle",
+      "clicks": 1
+    },
+    {
+      "url": "https://redblood.win/p/why-the-khazar-empire-converted-to",
       "clicks": 1
     }
   ]
