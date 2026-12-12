@@ -9,7 +9,8 @@ from google.analytics.data_v1beta import BetaAnalyticsDataClient
 from google.analytics.data_v1beta.types import (
     DateRange, Dimension, Metric, RunReportRequest, Filter, FilterExpression,
 )
-from google.oauth2 import service_account
+from google.oauth2.credentials import Credentials
+from google.auth.transport.requests import Request
 
 ROOT = Path(__file__).resolve().parents[1]
 START = os.environ.get("GA4_START_DATE", "2026-08-01")
@@ -29,10 +30,11 @@ def slug(url):
 def main():
     archive = json.loads((ROOT / "reports.json").read_text(encoding="utf-8"))
     urls = {slug(r["url"]): r["url"] for r in archive if slug(r.get("url", ""))}
-    credentials = service_account.Credentials.from_service_account_info(
-        json.loads(os.environ["GA4_SERVICE_ACCOUNT_JSON"]),
+    credentials = Credentials.from_authorized_user_info(
+        json.loads(os.environ["GA4_OAUTH_CREDENTIALS"]),
         scopes=["https://www.googleapis.com/auth/analytics.readonly"],
     )
+    credentials.refresh(Request())
     client = BetaAnalyticsDataClient(credentials=credentials)
     counts = Counter()
     offset = 0
