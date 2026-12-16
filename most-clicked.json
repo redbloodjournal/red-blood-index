@@ -1,9 +1,9 @@
 {
   "label": "Most Clicked Reports",
-  "period": "2026-08-01 through yesterday (GA4 property time) • refreshed 2026-12-16 04:17 UTC",
+  "period": "2026-08-01 through yesterday (GA4 property time) • refreshed 2026-12-16 19:25 UTC",
   "source": "Google Analytics 4 outbound click events",
-  "updated_at": "2026-12-16T04:17:40.021163+00:00",
-  "total_report_clicks": 308,
+  "updated_at": "2026-12-16T19:25:46.458177+00:00",
+  "total_report_clicks": 310,
   "reports": [
     {
       "url": "https://redblood.win/p/1607-death-is-not-destruction-only",
@@ -275,6 +275,10 @@
     },
     {
       "url": "https://redblood.win/p/the-rope-was-never-connected",
+      "clicks": 2
+    },
+    {
+      "url": "https://redblood.win/p/the-triangle-the-rule-of-fear",
       "clicks": 2
     },
     {
