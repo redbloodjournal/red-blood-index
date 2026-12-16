@@ -1,9 +1,9 @@
 {
   "label": "Most Clicked Reports",
-  "period": "2026-08-01 through yesterday (GA4 property time) • refreshed 2026-12-15 06:34 UTC",
+  "period": "2026-08-01 through yesterday (GA4 property time) • refreshed 2026-12-16 04:17 UTC",
   "source": "Google Analytics 4 outbound click events",
-  "updated_at": "2026-12-15T06:34:25.064196+00:00",
-  "total_report_clicks": 307,
+  "updated_at": "2026-12-16T04:17:40.021163+00:00",
+  "total_report_clicks": 308,
   "reports": [
     {
       "url": "https://redblood.win/p/1607-death-is-not-destruction-only",
@@ -615,6 +615,10 @@
     },
     {
       "url": "https://redblood.win/p/finding-yourself-through-purpose-e86",
+      "clicks": 1
+    },
+    {
+      "url": "https://redblood.win/p/litigation-as-censorship-how-courts",
       "clicks": 1
     },
     {
