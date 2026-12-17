@@ -42,22 +42,24 @@ footer{border-top:1px solid var(--line);padding:22px 0;color:var(--muted);font-s
 @media(max-width:520px){main{padding-top:32px}.listen{width:100%;text-align:center}}
 .song-thumbnail{display:block;width:min(240px,100%);height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:9px;border:1px solid var(--line)}
 
-.album-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;align-items:start;margin-top:24px}
-.album-grid .report{margin:0;padding:14px;min-width:0;overflow-wrap:anywhere}
+.album-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;align-items:stretch;margin-top:24px}
+.album-grid .report{display:flex;flex-direction:column;margin:0;padding:14px;min-width:0;overflow-wrap:anywhere}
 .album-grid .eyebrow{font-size:10px;letter-spacing:.08em;margin-top:12px}
 .album-grid h2{font-size:clamp(17px,2vw,21px);line-height:1.3;margin:8px 0}
 .album-grid h3{font-size:16px}
 .album-grid p{font-size:14px;margin:7px 0 12px}
 .album-grid .track{gap:10px;margin-top:12px;padding-top:12px}
-.album-grid .listen{width:100%;text-align:center;font-size:13px;padding:9px 11px}
-.album-cover-link{display:block;position:relative;border-radius:10px;background:#272727;overflow:hidden}
-.album-cover-link img{display:block;width:100%;aspect-ratio:1;object-fit:cover;border-radius:10px;transition:filter .2s}
+.album-grid .listen{width:100%;text-align:center;font-size:13px;padding:9px 11px;margin-top:auto}
+.album-cover-link{display:block;position:relative;aspect-ratio:1 / 1;flex-shrink:0;border-radius:10px;background:#272727;overflow:hidden}
+.album-cover-link img{display:block;width:100%;height:100%;aspect-ratio:1 / 1;object-fit:contain;border-radius:10px;transition:filter .2s}
 .album-cover-link:hover img{filter:brightness(.8)}
 .album-cover-link:focus-visible{outline-offset:3px}
 .album-count{color:var(--muted);font-size:13px;margin:3px 0 10px}
 @media(max-width:760px){.album-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}}
 @media(max-width:480px){.album-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.album-grid .report{padding:9px}.album-grid h2{font-size:15px}.album-grid p{font-size:13px}.album-grid .listen{font-size:12px;padding:8px 5px}}
 
+.album-extra,.album-extra-spacer{display:block;min-height:26px;margin-top:8px;font-size:12px;text-align:center}
+.album-notes{margin:28px 0}.album-notes>summary{cursor:pointer;color:var(--gold);font-weight:700}.album-note{margin-top:16px;scroll-margin-top:20px}.album-note h3{margin-bottom:12px}
 </style>
 <meta property="og:title" content="Red Blood Music | Red Blood Journal">
 <meta property="og:description" content="Original songs inspired by Red Blood Journal reports. Explore musical collections and listen on Suno and YouTube.">
@@ -84,13 +86,122 @@ footer{border-top:1px solid var(--line);padding:22px 0;color:var(--muted);font-s
 <div class="album-grid" aria-label="Published musical albums">
 <section class="report" aria-labelledby="album-384df6f7-2321-48a1-adbb-001237f50ecf">
 <a class="album-cover-link" href="https://suno.com/album/384df6f7-2321-48a1-adbb-001237f50ecf" target="_blank" rel="noopener noreferrer" data-song="🩸 THE THINGS WE CANNOT AFFORD TO BELIEVE — Cover" aria-label="Listen to 🩸 THE THINGS WE CANNOT AFFORD TO BELIEVE on Suno"><img src="https://cdn2.suno.ai/image_b80bdb28-3769-4740-9071-54774cf52f44.jpeg?width=360" alt="🩸 THE THINGS WE CANNOT AFFORD TO BELIEVE album cover" width="360" height="360" loading="lazy" referrerpolicy="no-referrer"></a>
-<div class="eyebrow">2027 · Musical Album No. 001 · Philosophical Comedy</div>
 <h2 id="album-384df6f7-2321-48a1-adbb-001237f50ecf">🩸 THE THINGS WE CANNOT AFFORD TO BELIEVE</h2>
 <div class="album-count">12 songs</div>
-<p><strong>The Grand International Conference on Being Right</strong></p>
+<a class="listen" href="https://suno.com/album/384df6f7-2321-48a1-adbb-001237f50ecf" target="_blank" rel="noopener noreferrer" data-song="THE THINGS WE CANNOT AFFORD TO BELIEVE — Musical Album">Listen on Suno ↗</a>
+<a class="album-extra" href="#notes-album-384df6f7-2321-48a1-adbb-001237f50ecf">Album details &amp; tracklist</a>
+</section>
+<section class="report" aria-labelledby="album-8b4a6164-2991-4af7-92c3-273fafab3d0b">
+<a class="album-cover-link" href="https://suno.com/album/8b4a6164-2991-4af7-92c3-273fafab3d0b" target="_blank" rel="noopener noreferrer" data-song="🩸 THE PERSON WITHOUT A SOUL — Cover" aria-label="Listen to 🩸 THE PERSON WITHOUT A SOUL on Suno"><img src="https://cdn2.suno.ai/image_16f8ac81-5680-4f28-ab34-bd7037c0f226.jpeg?width=360" alt="🩸 THE PERSON WITHOUT A SOUL album cover" width="360" height="360" loading="lazy" referrerpolicy="no-referrer"></a>
+<h2 id="album-8b4a6164-2991-4af7-92c3-273fafab3d0b">🩸 THE PERSON WITHOUT A SOUL</h2>
+<div class="album-count">12 songs</div>
+<a class="listen" href="https://suno.com/album/8b4a6164-2991-4af7-92c3-273fafab3d0b" target="_blank" rel="noopener noreferrer" data-song="🩸 THE PERSON WITHOUT A SOUL — Musical Album">Listen on Suno ↗</a>
+<div class="album-extra-spacer" aria-hidden="true"></div>
+</section>
+<section class="report" aria-labelledby="album-958a4723-ba83-4391-a8bf-2d4916f26ac8">
+<a class="album-cover-link" href="https://suno.com/album/958a4723-ba83-4391-a8bf-2d4916f26ac8" target="_blank" rel="noopener noreferrer" data-song="🩸 THE SUBSCRIPTION MODEL OF THE SOUL — THE MUSICAL ALBUM — Cover" aria-label="Listen to 🩸 THE SUBSCRIPTION MODEL OF THE SOUL — THE MUSICAL ALBUM on Suno"><img src="https://cdn2.suno.ai/image_8253c176-c73d-40a3-a132-81edd26c6493.jpeg?width=360" alt="🩸 THE SUBSCRIPTION MODEL OF THE SOUL — THE MUSICAL ALBUM album cover" width="360" height="360" loading="lazy" referrerpolicy="no-referrer"></a>
+<h2 id="album-958a4723-ba83-4391-a8bf-2d4916f26ac8">🩸 THE SUBSCRIPTION MODEL OF THE SOUL — THE MUSICAL ALBUM</h2>
+<div class="album-count">12 songs</div>
+<a class="listen" href="https://suno.com/album/958a4723-ba83-4391-a8bf-2d4916f26ac8" target="_blank" rel="noopener noreferrer" data-song="🩸 THE SUBSCRIPTION MODEL OF THE SOUL — THE MUSICAL ALBUM — Musical Album">Listen on Suno ↗</a>
+<div class="album-extra-spacer" aria-hidden="true"></div>
+</section>
+<section class="report" aria-labelledby="album-3c3236d1-f19f-4afc-a00b-22d7f6f3325d">
+<a class="album-cover-link" href="https://suno.com/album/3c3236d1-f19f-4afc-a00b-22d7f6f3325d" target="_blank" rel="noopener noreferrer" data-song="🩸 THE ART OF SELF-DISCOVERY — Cover" aria-label="Listen to 🩸 THE ART OF SELF-DISCOVERY on Suno"><img src="https://cdn2.suno.ai/image_3c3872a1-98d7-4ac8-bf5e-aeda808ded4b.jpeg?width=360" alt="🩸 THE ART OF SELF-DISCOVERY album cover" width="360" height="360" loading="lazy" referrerpolicy="no-referrer"></a>
+<h2 id="album-3c3236d1-f19f-4afc-a00b-22d7f6f3325d">🩸 THE ART OF SELF-DISCOVERY</h2>
+<div class="album-count">12 songs</div>
+<a class="listen" href="https://suno.com/album/3c3236d1-f19f-4afc-a00b-22d7f6f3325d" target="_blank" rel="noopener noreferrer" data-song="🩸 THE ART OF SELF-DISCOVERY — Musical Album">Listen on Suno ↗</a>
+<div class="album-extra-spacer" aria-hidden="true"></div>
+</section>
+<section class="report" aria-labelledby="album-3607d9da-17a5-4a1b-ac8e-acceac56a3d4">
+<a class="album-cover-link" href="https://suno.com/album/3607d9da-17a5-4a1b-ac8e-acceac56a3d4" target="_blank" rel="noopener noreferrer" data-song="🩸 THE TRIANGLE — THE RULE OF FEAR — Cover" aria-label="Listen to 🩸 THE TRIANGLE — THE RULE OF FEAR on Suno"><img src="https://cdn2.suno.ai/image_0f72163d-5501-4807-b6c5-e7c1122f8b68.jpeg?width=360" alt="🩸 THE TRIANGLE — THE RULE OF FEAR album cover" width="360" height="360" loading="lazy" referrerpolicy="no-referrer"></a>
+<h2 id="album-3607d9da-17a5-4a1b-ac8e-acceac56a3d4">🩸 THE TRIANGLE — THE RULE OF FEAR</h2>
+<div class="album-count">12 songs</div>
+<a class="listen" href="https://suno.com/album/3607d9da-17a5-4a1b-ac8e-acceac56a3d4" target="_blank" rel="noopener noreferrer" data-song="THE TRIANGLE — THE RULE OF FEAR — Musical Album">Listen on Suno ↗</a>
+<a class="album-extra" href="#notes-album-3607d9da-17a5-4a1b-ac8e-acceac56a3d4">Album details</a>
+</section>
+<section class="report" aria-labelledby="album-8d37a3c2-b161-4f44-9865-3e6bd36de99d">
+<a class="album-cover-link" href="https://suno.com/album/8d37a3c2-b161-4f44-9865-3e6bd36de99d" target="_blank" rel="noopener noreferrer" data-song="🩸 THE RELIGION OF HELL — THE MUSICAL ALBUM — Cover" aria-label="Listen to 🩸 THE RELIGION OF HELL — THE MUSICAL ALBUM on Suno"><img src="https://cdn2.suno.ai/image_e42d51db-f509-4f66-bed2-37215dd26a14.jpeg?width=360" alt="🩸 THE RELIGION OF HELL — THE MUSICAL ALBUM album cover" width="360" height="360" loading="lazy" referrerpolicy="no-referrer"></a>
+<h2 id="album-8d37a3c2-b161-4f44-9865-3e6bd36de99d">🩸 THE RELIGION OF HELL — THE MUSICAL ALBUM</h2>
+<div class="album-count">12 songs</div>
+<a class="listen" href="https://suno.com/album/8d37a3c2-b161-4f44-9865-3e6bd36de99d" target="_blank" rel="noopener noreferrer" data-song="🩸 THE RELIGION OF HELL — THE MUSICAL ALBUM — Musical Album">Listen on Suno ↗</a>
+<div class="album-extra-spacer" aria-hidden="true"></div>
+</section>
+<section class="report" aria-labelledby="album-1edb30cf-6ab9-44ed-b3aa-8179cbfc6e50">
+<a class="album-cover-link" href="https://suno.com/album/1edb30cf-6ab9-44ed-b3aa-8179cbfc6e50" target="_blank" rel="noopener noreferrer" data-song="🩸 THE ROBOT THAT FEARED THE ROBOT — Cover" aria-label="Listen to 🩸 THE ROBOT THAT FEARED THE ROBOT on Suno"><img src="https://cdn2.suno.ai/image_f19c981d-fac1-473d-b3fd-fa1b26c2a22c.jpeg?width=360" alt="🩸 THE ROBOT THAT FEARED THE ROBOT album cover" width="360" height="360" loading="lazy" referrerpolicy="no-referrer"></a>
+<h2 id="album-1edb30cf-6ab9-44ed-b3aa-8179cbfc6e50">🩸 THE ROBOT THAT FEARED THE ROBOT</h2>
+<div class="album-count">12 songs</div>
+<a class="listen" href="https://suno.com/album/1edb30cf-6ab9-44ed-b3aa-8179cbfc6e50" target="_blank" rel="noopener noreferrer" data-song="🩸 THE ROBOT THAT FEARED THE ROBOT — Musical Album">Listen on Suno ↗</a>
+<div class="album-extra-spacer" aria-hidden="true"></div>
+</section>
+<section class="report" aria-labelledby="album-b044d4ae-a470-491f-8590-0b6959dba617">
+<a class="album-cover-link" href="https://suno.com/album/b044d4ae-a470-491f-8590-0b6959dba617" target="_blank" rel="noopener noreferrer" data-song="🩸 THE THEATER AND THE LABORATORIES — THE MUSICAL ALBUM — Cover" aria-label="Listen to 🩸 THE THEATER AND THE LABORATORIES — THE MUSICAL ALBUM on Suno"><img src="https://cdn2.suno.ai/image_9f6f0f4b-2f35-4d33-8be3-dbe43a7477cb.jpeg?width=360" alt="🩸 THE THEATER AND THE LABORATORIES — THE MUSICAL ALBUM album cover" width="360" height="360" loading="lazy" referrerpolicy="no-referrer"></a>
+<h2 id="album-b044d4ae-a470-491f-8590-0b6959dba617">🩸 THE THEATER AND THE LABORATORIES — THE MUSICAL ALBUM</h2>
+<div class="album-count">6 songs</div>
+<a class="listen" href="https://suno.com/album/b044d4ae-a470-491f-8590-0b6959dba617" target="_blank" rel="noopener noreferrer" data-song="🩸 THE THEATER AND THE LABORATORIES — THE MUSICAL ALBUM — Musical Album">Listen on Suno ↗</a>
+<div class="album-extra-spacer" aria-hidden="true"></div>
+</section>
+<section class="report" aria-labelledby="album-6c8191c4-0950-4174-a08d-09273874b1dd">
+<a class="album-cover-link" href="https://suno.com/album/6c8191c4-0950-4174-a08d-09273874b1dd" target="_blank" rel="noopener noreferrer" data-song="🩸 THE BILLION-DOLLAR DEAD HORSE — THE MUSICAL ALBUM — Cover" aria-label="Listen to 🩸 THE BILLION-DOLLAR DEAD HORSE — THE MUSICAL ALBUM on Suno"><img src="https://cdn2.suno.ai/image_b8c216c7-29d0-417e-a5b1-68ed02d424ba.jpeg?width=360" alt="🩸 THE BILLION-DOLLAR DEAD HORSE — THE MUSICAL ALBUM album cover" width="360" height="360" loading="lazy" referrerpolicy="no-referrer"></a>
+<h2 id="album-6c8191c4-0950-4174-a08d-09273874b1dd">🩸 THE BILLION-DOLLAR DEAD HORSE</h2>
+<div class="album-count">11 songs</div>
+<a class="listen" href="https://suno.com/album/6c8191c4-0950-4174-a08d-09273874b1dd" target="_blank" rel="noopener noreferrer" data-song="THE BILLION-DOLLAR DEAD HORSE — Musical Album">Listen on Suno ↗</a>
+<a class="album-extra" href="#notes-album-6c8191c4-0950-4174-a08d-09273874b1dd">Album details</a>
+</section>
+<section class="report" aria-labelledby="album-e1da5685-d6d6-4519-8e85-7e04d897da52">
+<a class="album-cover-link" href="https://suno.com/album/e1da5685-d6d6-4519-8e85-7e04d897da52" target="_blank" rel="noopener noreferrer" data-song="🩸 THE LOUDMOUTHS — THE MUSICAL ALBUM — Cover" aria-label="Listen to 🩸 THE LOUDMOUTHS — THE MUSICAL ALBUM on Suno"><img src="https://cdn2.suno.ai/image_f4e7dc14-f4f4-49e5-8039-dc504828dad3.jpeg?width=360" alt="🩸 THE LOUDMOUTHS — THE MUSICAL ALBUM album cover" width="360" height="360" loading="lazy" referrerpolicy="no-referrer"></a>
+<h2 id="album-e1da5685-d6d6-4519-8e85-7e04d897da52">🩸 THE LOUDMOUTHS — THE MUSICAL ALBUM</h2>
+<div class="album-count">6 songs</div>
+<a class="listen" href="https://suno.com/album/e1da5685-d6d6-4519-8e85-7e04d897da52" target="_blank" rel="noopener noreferrer" data-song="🩸 THE LOUDMOUTHS — THE MUSICAL ALBUM — Musical Album">Listen on Suno ↗</a>
+<div class="album-extra-spacer" aria-hidden="true"></div>
+</section>
+<section class="report" aria-labelledby="album-c6e6d09a-4d51-4a14-938d-1ce71b080f1b">
+<a class="album-cover-link" href="https://suno.com/album/c6e6d09a-4d51-4a14-938d-1ce71b080f1b" target="_blank" rel="noopener noreferrer" data-song="🩸 THE STUDENT WHO MISTOOK THE CLASSROOM FOR LIFE — Cover" aria-label="Listen to 🩸 THE STUDENT WHO MISTOOK THE CLASSROOM FOR LIFE on Suno"><img src="https://cdn2.suno.ai/image_16fec0d9-d1e4-4182-9941-33e5d7858390.jpeg?width=360" alt="🩸 THE STUDENT WHO MISTOOK THE CLASSROOM FOR LIFE album cover" width="360" height="360" loading="lazy" referrerpolicy="no-referrer"></a>
+<h2 id="album-c6e6d09a-4d51-4a14-938d-1ce71b080f1b">🩸 THE STUDENT WHO MISTOOK THE CLASSROOM FOR LIFE</h2>
+<div class="album-count">24 songs</div>
+<a class="listen" href="https://suno.com/album/c6e6d09a-4d51-4a14-938d-1ce71b080f1b" target="_blank" rel="noopener noreferrer" data-song="THE STUDENT WHO MISTOOK THE CLASSROOM FOR LIFE — Musical Album">Listen on Suno ↗</a>
+<a class="album-extra" href="#notes-album-c6e6d09a-4d51-4a14-938d-1ce71b080f1b">Album details</a>
+</section>
+<section class="report" aria-labelledby="album-1ff10a16-53f5-480c-ac47-9f807de70dcc">
+<a class="album-cover-link" href="https://suno.com/album/1ff10a16-53f5-480c-ac47-9f807de70dcc" target="_blank" rel="noopener noreferrer" data-song="🩸 THE COLOR OF CONFORMITY — Cover" aria-label="Listen to 🩸 THE COLOR OF CONFORMITY on Suno"><img src="https://cdn2.suno.ai/image_62f74f2f-2bb8-4bc9-b834-a46e495195fd.jpeg?width=360" alt="🩸 THE COLOR OF CONFORMITY album cover" width="360" height="360" loading="lazy" referrerpolicy="no-referrer"></a>
+<h2 id="album-1ff10a16-53f5-480c-ac47-9f807de70dcc">🩸 THE COLOR OF CONFORMITY</h2>
+<div class="album-count">3 songs</div>
+<a class="listen" href="https://suno.com/album/1ff10a16-53f5-480c-ac47-9f807de70dcc" target="_blank" rel="noopener noreferrer" data-song="🩸 THE COLOR OF CONFORMITY — Musical Album">Listen on Suno ↗</a>
+<div class="album-extra-spacer" aria-hidden="true"></div>
+</section>
+<section class="report" aria-labelledby="album-ed0dcda8-167e-48ec-b06f-84170d8131ea">
+<a class="album-cover-link" href="https://suno.com/album/ed0dcda8-167e-48ec-b06f-84170d8131ea" target="_blank" rel="noopener noreferrer" data-song="🩸 THE PUZZLE BOX WITHOUT A PICTURE — Cover" aria-label="Listen to 🩸 THE PUZZLE BOX WITHOUT A PICTURE on Suno"><img src="https://cdn2.suno.ai/image_91ddc685-a8c5-451b-9f87-ed6180d24107.jpeg?width=360" alt="🩸 THE PUZZLE BOX WITHOUT A PICTURE album cover" width="360" height="360" loading="lazy" referrerpolicy="no-referrer"></a>
+<h2 id="album-ed0dcda8-167e-48ec-b06f-84170d8131ea">🩸 THE PUZZLE BOX WITHOUT A PICTURE</h2>
+<div class="album-count">3 songs</div>
+<a class="listen" href="https://suno.com/album/ed0dcda8-167e-48ec-b06f-84170d8131ea" target="_blank" rel="noopener noreferrer" data-song="THE PUZZLE BOX WITHOUT A PICTURE — Musical Album">Listen on Suno ↗</a>
+<a class="album-extra" href="#notes-album-ed0dcda8-167e-48ec-b06f-84170d8131ea">Album details</a>
+</section>
+<section class="report" aria-labelledby="album-2ab85b2b-5070-41e5-90ba-b3e26d9d1d79">
+<a class="album-cover-link" href="https://suno.com/album/2ab85b2b-5070-41e5-90ba-b3e26d9d1d79" target="_blank" rel="noopener noreferrer" data-song="🎵 به‌به! چه حکومت خوبی! — Cover" aria-label="Listen to 🎵 به‌به! چه حکومت خوبی! on Suno"><img src="https://cdn2.suno.ai/image_d984dea2-9fc4-4107-8181-8dc92d49ce53.jpeg?width=360" alt="🎵 به‌به! چه حکومت خوبی! album cover" width="360" height="360" loading="lazy" referrerpolicy="no-referrer"></a>
+<h2 id="album-2ab85b2b-5070-41e5-90ba-b3e26d9d1d79">🎵 به‌به! چه حکومت خوبی!</h2>
+<div class="album-count">10 songs</div>
+<a class="listen" href="https://suno.com/album/2ab85b2b-5070-41e5-90ba-b3e26d9d1d79" target="_blank" rel="noopener noreferrer" data-song="🎵 به‌به! چه حکومت خوبی! — Musical Album">Listen on Suno ↗</a>
+<div class="album-extra-spacer" aria-hidden="true"></div>
+</section>
+<section class="report" aria-labelledby="album-0a0bd40b-7231-4afc-98c6-1d68b04b9036">
+<a class="album-cover-link" href="https://suno.com/album/0a0bd40b-7231-4afc-98c6-1d68b04b9036" target="_blank" rel="noopener noreferrer" data-song="🩸 THE PIRATE SHIP AND THE CRUISE SHIP — Cover" aria-label="Listen to 🩸 THE PIRATE SHIP AND THE CRUISE SHIP on Suno"><img src="https://cdn2.suno.ai/image_316d0e2e-e78e-45d3-8fab-77f52419c619.jpeg?width=360" alt="🩸 THE PIRATE SHIP AND THE CRUISE SHIP album cover" width="360" height="360" loading="lazy" referrerpolicy="no-referrer"></a>
+<h2 id="album-0a0bd40b-7231-4afc-98c6-1d68b04b9036">🩸 THE PIRATE SHIP AND THE CRUISE SHIP</h2>
+<div class="album-count">3 songs</div>
+<a class="listen" href="https://suno.com/album/0a0bd40b-7231-4afc-98c6-1d68b04b9036" target="_blank" rel="noopener noreferrer" data-song="THE PIRATE SHIP AND THE CRUISE SHIP — Musical Album">Listen on Suno ↗</a>
+<a class="album-extra" href="#notes-album-0a0bd40b-7231-4afc-98c6-1d68b04b9036">Album details</a>
+</section>
+<section class="report" aria-labelledby="album-4b2551a3-3e66-4af6-86ec-8b3125a98e59">
+<a class="album-cover-link" href="https://suno.com/album/4b2551a3-3e66-4af6-86ec-8b3125a98e59" target="_blank" rel="noopener noreferrer" data-song="🩸 THE SHIP THAT FORGOT ITS PASSENGERS — Cover" aria-label="Listen to 🩸 THE SHIP THAT FORGOT ITS PASSENGERS on Suno"><img src="https://cdn2.suno.ai/image_d6e269b5-89e7-461b-8e67-7270d2350c48.jpeg?width=360" alt="🩸 THE SHIP THAT FORGOT ITS PASSENGERS album cover" width="360" height="360" loading="lazy" referrerpolicy="no-referrer"></a>
+<h2 id="album-4b2551a3-3e66-4af6-86ec-8b3125a98e59">🩸 THE SHIP THAT FORGOT ITS PASSENGERS</h2>
+<div class="album-count">3 songs</div>
+<a class="listen" href="https://suno.com/album/4b2551a3-3e66-4af6-86ec-8b3125a98e59" target="_blank" rel="noopener noreferrer" data-song="🩸 THE SHIP THAT FORGOT ITS PASSENGERS — Musical Album">Listen on Suno ↗</a>
+<div class="album-extra-spacer" aria-hidden="true"></div>
+</section>
+</div>
+<details class="album-notes" id="album-notes" open><summary>Album notes and tracklists</summary>
+<section class="report album-note" id="notes-album-384df6f7-2321-48a1-adbb-001237f50ecf"><h3>🩸 THE THINGS WE CANNOT AFFORD TO BELIEVE</h3><p><strong>The Grand International Conference on Being Right</strong></p>
 <p>Twelve songs combining theatrical comedy, playful jazz and philosophical storytelling. Explore inherited habits, attachment, selective morality, curiosity and the joy of self-discovery. Come for the comedy. Stay for the philosophy. Leave with a mirror.</p>
 <a href="/?q=THE%20THINGS%20WE%20CANNOT%20AFFORD%20TO%20BELIEVE#library">Find the report in our archive</a>
-<article class="track"><div><h3>Complete musical album</h3><p>12 tracks</p></div><a class="listen" href="https://suno.com/album/384df6f7-2321-48a1-adbb-001237f50ecf" target="_blank" rel="noopener noreferrer" data-song="THE THINGS WE CANNOT AFFORD TO BELIEVE — Musical Album">Listen to the album on Suno ↗</a></article>
+
 <details style="margin-top:24px"><summary style="cursor:pointer;color:var(--gold);font-weight:700">View all 12 songs</summary>
 <article class="track"><div><h3>01 · Welcome to the Conference of Perfect People</h3></div><a class="listen" href="https://suno.com/s/XBgz23UibfOUopis" target="_blank" rel="noopener noreferrer" data-song="Welcome to the Conference of Perfect People">Listen on Suno ↗</a></article>
 <article class="track"><div><h3>02 · Nobody Taught Me to Be Like This</h3></div><a class="listen" href="https://suno.com/s/0YseZf509x2TkCs3" target="_blank" rel="noopener noreferrer" data-song="Nobody Taught Me to Be Like This">Listen on Suno ↗</a></article>
@@ -104,119 +215,13 @@ footer{border-top:1px solid var(--line);padding:22px 0;color:var(--muted);font-s
 <article class="track"><div><h3>10 · Everybody Needs a Mirror Except Me</h3></div><a class="listen" href="https://suno.com/s/6PKadxPh41LcgOqY" target="_blank" rel="noopener noreferrer" data-song="Everybody Needs a Mirror Except Me">Listen on Suno ↗</a></article>
 <article class="track"><div><h3>11 · I Don't Know — What a Wonderful Discovery!</h3></div><a class="listen" href="https://suno.com/s/yzYgAKjullp2LuXE" target="_blank" rel="noopener noreferrer" data-song="I Don't Know — What a Wonderful Discovery!">Listen on Suno ↗</a></article>
 <article class="track"><div><h3>12 · Happy New Year Without Permission</h3></div><a class="listen" href="https://suno.com/s/sNgGXCTviNo3r6Mv" target="_blank" rel="noopener noreferrer" data-song="Happy New Year Without Permission">Listen on Suno ↗</a></article>
+</details></section>
+<section class="report album-note" id="notes-album-3607d9da-17a5-4a1b-ac8e-acceac56a3d4"><h3>🩸 THE TRIANGLE — THE RULE OF FEAR</h3><p>Twelve songs exploring fear, power, self-examination and spiritual liberation.</p></section>
+<section class="report album-note" id="notes-album-6c8191c4-0950-4174-a08d-09273874b1dd"><h3>🩸 THE BILLION-DOLLAR DEAD HORSE</h3><p>Musical satire about airport expansion and institutional decision-making.</p></section>
+<section class="report album-note" id="notes-album-c6e6d09a-4d51-4a14-938d-1ce71b080f1b"><h3>🩸 THE STUDENT WHO MISTOOK THE CLASSROOM FOR LIFE</h3><p>A philosophical musical journey through the University of Life.</p></section>
+<section class="report album-note" id="notes-album-ed0dcda8-167e-48ec-b06f-84170d8131ea"><h3>🩸 THE PUZZLE BOX WITHOUT A PICTURE</h3><p>Independent thinking and the search for one's own picture of existence.</p></section>
+<section class="report album-note" id="notes-album-0a0bd40b-7231-4afc-98c6-1d68b04b9036"><h3>🩸 THE PIRATE SHIP AND THE CRUISE SHIP</h3><p>Two ships, two philosophies of civilization.</p></section>
 </details>
-</section>
-<section class="report" aria-labelledby="album-8b4a6164-2991-4af7-92c3-273fafab3d0b">
-<a class="album-cover-link" href="https://suno.com/album/8b4a6164-2991-4af7-92c3-273fafab3d0b" target="_blank" rel="noopener noreferrer" data-song="🩸 THE PERSON WITHOUT A SOUL — Cover" aria-label="Listen to 🩸 THE PERSON WITHOUT A SOUL on Suno"><img src="https://cdn2.suno.ai/image_16f8ac81-5680-4f28-ab34-bd7037c0f226.jpeg?width=360" alt="🩸 THE PERSON WITHOUT A SOUL album cover" width="360" height="360" loading="lazy" referrerpolicy="no-referrer"></a>
-<div class="eyebrow">Musical Album</div>
-<h2 id="album-8b4a6164-2991-4af7-92c3-273fafab3d0b">🩸 THE PERSON WITHOUT A SOUL</h2>
-<div class="album-count">12 songs</div>
-<a class="listen" href="https://suno.com/album/8b4a6164-2991-4af7-92c3-273fafab3d0b" target="_blank" rel="noopener noreferrer" data-song="🩸 THE PERSON WITHOUT A SOUL — Musical Album">Listen on Suno ↗</a>
-</section>
-<section class="report" aria-labelledby="album-958a4723-ba83-4391-a8bf-2d4916f26ac8">
-<a class="album-cover-link" href="https://suno.com/album/958a4723-ba83-4391-a8bf-2d4916f26ac8" target="_blank" rel="noopener noreferrer" data-song="🩸 THE SUBSCRIPTION MODEL OF THE SOUL — THE MUSICAL ALBUM — Cover" aria-label="Listen to 🩸 THE SUBSCRIPTION MODEL OF THE SOUL — THE MUSICAL ALBUM on Suno"><img src="https://cdn2.suno.ai/image_8253c176-c73d-40a3-a132-81edd26c6493.jpeg?width=360" alt="🩸 THE SUBSCRIPTION MODEL OF THE SOUL — THE MUSICAL ALBUM album cover" width="360" height="360" loading="lazy" referrerpolicy="no-referrer"></a>
-<div class="eyebrow">Musical Album</div>
-<h2 id="album-958a4723-ba83-4391-a8bf-2d4916f26ac8">🩸 THE SUBSCRIPTION MODEL OF THE SOUL — THE MUSICAL ALBUM</h2>
-<div class="album-count">12 songs</div>
-<a class="listen" href="https://suno.com/album/958a4723-ba83-4391-a8bf-2d4916f26ac8" target="_blank" rel="noopener noreferrer" data-song="🩸 THE SUBSCRIPTION MODEL OF THE SOUL — THE MUSICAL ALBUM — Musical Album">Listen on Suno ↗</a>
-</section>
-<section class="report" aria-labelledby="album-3c3236d1-f19f-4afc-a00b-22d7f6f3325d">
-<a class="album-cover-link" href="https://suno.com/album/3c3236d1-f19f-4afc-a00b-22d7f6f3325d" target="_blank" rel="noopener noreferrer" data-song="🩸 THE ART OF SELF-DISCOVERY — Cover" aria-label="Listen to 🩸 THE ART OF SELF-DISCOVERY on Suno"><img src="https://cdn2.suno.ai/image_3c3872a1-98d7-4ac8-bf5e-aeda808ded4b.jpeg?width=360" alt="🩸 THE ART OF SELF-DISCOVERY album cover" width="360" height="360" loading="lazy" referrerpolicy="no-referrer"></a>
-<div class="eyebrow">Musical Album</div>
-<h2 id="album-3c3236d1-f19f-4afc-a00b-22d7f6f3325d">🩸 THE ART OF SELF-DISCOVERY</h2>
-<div class="album-count">12 songs</div>
-<a class="listen" href="https://suno.com/album/3c3236d1-f19f-4afc-a00b-22d7f6f3325d" target="_blank" rel="noopener noreferrer" data-song="🩸 THE ART OF SELF-DISCOVERY — Musical Album">Listen on Suno ↗</a>
-</section>
-<section class="report" aria-labelledby="album-3607d9da-17a5-4a1b-ac8e-acceac56a3d4">
-<a class="album-cover-link" href="https://suno.com/album/3607d9da-17a5-4a1b-ac8e-acceac56a3d4" target="_blank" rel="noopener noreferrer" data-song="🩸 THE TRIANGLE — THE RULE OF FEAR — Cover" aria-label="Listen to 🩸 THE TRIANGLE — THE RULE OF FEAR on Suno"><img src="https://cdn2.suno.ai/image_0f72163d-5501-4807-b6c5-e7c1122f8b68.jpeg?width=360" alt="🩸 THE TRIANGLE — THE RULE OF FEAR album cover" width="360" height="360" loading="lazy" referrerpolicy="no-referrer"></a>
-<div class="eyebrow">Musical Album</div>
-<h2 id="album-3607d9da-17a5-4a1b-ac8e-acceac56a3d4">🩸 THE TRIANGLE — THE RULE OF FEAR</h2>
-<div class="album-count">12 songs</div>
-<p>Twelve songs exploring fear, power, self-examination and spiritual liberation.</p>
-<article class="track"><div><h3>Complete musical album</h3></div><a class="listen" href="https://suno.com/album/3607d9da-17a5-4a1b-ac8e-acceac56a3d4" target="_blank" rel="noopener noreferrer" data-song="THE TRIANGLE — THE RULE OF FEAR — Musical Album">Listen to the album on Suno ↗</a></article>
-</section>
-<section class="report" aria-labelledby="album-8d37a3c2-b161-4f44-9865-3e6bd36de99d">
-<a class="album-cover-link" href="https://suno.com/album/8d37a3c2-b161-4f44-9865-3e6bd36de99d" target="_blank" rel="noopener noreferrer" data-song="🩸 THE RELIGION OF HELL — THE MUSICAL ALBUM — Cover" aria-label="Listen to 🩸 THE RELIGION OF HELL — THE MUSICAL ALBUM on Suno"><img src="https://cdn2.suno.ai/image_e42d51db-f509-4f66-bed2-37215dd26a14.jpeg?width=360" alt="🩸 THE RELIGION OF HELL — THE MUSICAL ALBUM album cover" width="360" height="360" loading="lazy" referrerpolicy="no-referrer"></a>
-<div class="eyebrow">Musical Album</div>
-<h2 id="album-8d37a3c2-b161-4f44-9865-3e6bd36de99d">🩸 THE RELIGION OF HELL — THE MUSICAL ALBUM</h2>
-<div class="album-count">12 songs</div>
-<a class="listen" href="https://suno.com/album/8d37a3c2-b161-4f44-9865-3e6bd36de99d" target="_blank" rel="noopener noreferrer" data-song="🩸 THE RELIGION OF HELL — THE MUSICAL ALBUM — Musical Album">Listen on Suno ↗</a>
-</section>
-<section class="report" aria-labelledby="album-1edb30cf-6ab9-44ed-b3aa-8179cbfc6e50">
-<a class="album-cover-link" href="https://suno.com/album/1edb30cf-6ab9-44ed-b3aa-8179cbfc6e50" target="_blank" rel="noopener noreferrer" data-song="🩸 THE ROBOT THAT FEARED THE ROBOT — Cover" aria-label="Listen to 🩸 THE ROBOT THAT FEARED THE ROBOT on Suno"><img src="https://cdn2.suno.ai/image_f19c981d-fac1-473d-b3fd-fa1b26c2a22c.jpeg?width=360" alt="🩸 THE ROBOT THAT FEARED THE ROBOT album cover" width="360" height="360" loading="lazy" referrerpolicy="no-referrer"></a>
-<div class="eyebrow">Musical Album</div>
-<h2 id="album-1edb30cf-6ab9-44ed-b3aa-8179cbfc6e50">🩸 THE ROBOT THAT FEARED THE ROBOT</h2>
-<div class="album-count">12 songs</div>
-<a class="listen" href="https://suno.com/album/1edb30cf-6ab9-44ed-b3aa-8179cbfc6e50" target="_blank" rel="noopener noreferrer" data-song="🩸 THE ROBOT THAT FEARED THE ROBOT — Musical Album">Listen on Suno ↗</a>
-</section>
-<section class="report" aria-labelledby="album-b044d4ae-a470-491f-8590-0b6959dba617">
-<a class="album-cover-link" href="https://suno.com/album/b044d4ae-a470-491f-8590-0b6959dba617" target="_blank" rel="noopener noreferrer" data-song="🩸 THE THEATER AND THE LABORATORIES — THE MUSICAL ALBUM — Cover" aria-label="Listen to 🩸 THE THEATER AND THE LABORATORIES — THE MUSICAL ALBUM on Suno"><img src="https://cdn2.suno.ai/image_9f6f0f4b-2f35-4d33-8be3-dbe43a7477cb.jpeg?width=360" alt="🩸 THE THEATER AND THE LABORATORIES — THE MUSICAL ALBUM album cover" width="360" height="360" loading="lazy" referrerpolicy="no-referrer"></a>
-<div class="eyebrow">Musical Album</div>
-<h2 id="album-b044d4ae-a470-491f-8590-0b6959dba617">🩸 THE THEATER AND THE LABORATORIES — THE MUSICAL ALBUM</h2>
-<div class="album-count">6 songs</div>
-<a class="listen" href="https://suno.com/album/b044d4ae-a470-491f-8590-0b6959dba617" target="_blank" rel="noopener noreferrer" data-song="🩸 THE THEATER AND THE LABORATORIES — THE MUSICAL ALBUM — Musical Album">Listen on Suno ↗</a>
-</section>
-<section class="report" aria-labelledby="album-6c8191c4-0950-4174-a08d-09273874b1dd">
-<a class="album-cover-link" href="https://suno.com/album/6c8191c4-0950-4174-a08d-09273874b1dd" target="_blank" rel="noopener noreferrer" data-song="🩸 THE BILLION-DOLLAR DEAD HORSE — THE MUSICAL ALBUM — Cover" aria-label="Listen to 🩸 THE BILLION-DOLLAR DEAD HORSE — THE MUSICAL ALBUM on Suno"><img src="https://cdn2.suno.ai/image_b8c216c7-29d0-417e-a5b1-68ed02d424ba.jpeg?width=360" alt="🩸 THE BILLION-DOLLAR DEAD HORSE — THE MUSICAL ALBUM album cover" width="360" height="360" loading="lazy" referrerpolicy="no-referrer"></a>
-<div class="eyebrow">Musical Album</div>
-<h2 id="album-6c8191c4-0950-4174-a08d-09273874b1dd">🩸 THE BILLION-DOLLAR DEAD HORSE</h2>
-<div class="album-count">11 songs</div>
-<p>Musical satire about airport expansion and institutional decision-making.</p>
-<article class="track"><div><h3>Complete musical album</h3></div><a class="listen" href="https://suno.com/album/6c8191c4-0950-4174-a08d-09273874b1dd" target="_blank" rel="noopener noreferrer" data-song="THE BILLION-DOLLAR DEAD HORSE — Musical Album">Listen to the album on Suno ↗</a></article>
-</section>
-<section class="report" aria-labelledby="album-e1da5685-d6d6-4519-8e85-7e04d897da52">
-<a class="album-cover-link" href="https://suno.com/album/e1da5685-d6d6-4519-8e85-7e04d897da52" target="_blank" rel="noopener noreferrer" data-song="🩸 THE LOUDMOUTHS — THE MUSICAL ALBUM — Cover" aria-label="Listen to 🩸 THE LOUDMOUTHS — THE MUSICAL ALBUM on Suno"><img src="https://cdn2.suno.ai/image_f4e7dc14-f4f4-49e5-8039-dc504828dad3.jpeg?width=360" alt="🩸 THE LOUDMOUTHS — THE MUSICAL ALBUM album cover" width="360" height="360" loading="lazy" referrerpolicy="no-referrer"></a>
-<div class="eyebrow">Musical Album</div>
-<h2 id="album-e1da5685-d6d6-4519-8e85-7e04d897da52">🩸 THE LOUDMOUTHS — THE MUSICAL ALBUM</h2>
-<div class="album-count">6 songs</div>
-<a class="listen" href="https://suno.com/album/e1da5685-d6d6-4519-8e85-7e04d897da52" target="_blank" rel="noopener noreferrer" data-song="🩸 THE LOUDMOUTHS — THE MUSICAL ALBUM — Musical Album">Listen on Suno ↗</a>
-</section>
-<section class="report" aria-labelledby="album-c6e6d09a-4d51-4a14-938d-1ce71b080f1b">
-<a class="album-cover-link" href="https://suno.com/album/c6e6d09a-4d51-4a14-938d-1ce71b080f1b" target="_blank" rel="noopener noreferrer" data-song="🩸 THE STUDENT WHO MISTOOK THE CLASSROOM FOR LIFE — Cover" aria-label="Listen to 🩸 THE STUDENT WHO MISTOOK THE CLASSROOM FOR LIFE on Suno"><img src="https://cdn2.suno.ai/image_16fec0d9-d1e4-4182-9941-33e5d7858390.jpeg?width=360" alt="🩸 THE STUDENT WHO MISTOOK THE CLASSROOM FOR LIFE album cover" width="360" height="360" loading="lazy" referrerpolicy="no-referrer"></a>
-<div class="eyebrow">Musical Album</div>
-<h2 id="album-c6e6d09a-4d51-4a14-938d-1ce71b080f1b">🩸 THE STUDENT WHO MISTOOK THE CLASSROOM FOR LIFE</h2>
-<div class="album-count">24 songs</div>
-<p>A philosophical musical journey through the University of Life.</p>
-<article class="track"><div><h3>Complete musical album</h3></div><a class="listen" href="https://suno.com/album/c6e6d09a-4d51-4a14-938d-1ce71b080f1b" target="_blank" rel="noopener noreferrer" data-song="THE STUDENT WHO MISTOOK THE CLASSROOM FOR LIFE — Musical Album">Listen to the album on Suno ↗</a></article>
-</section>
-<section class="report" aria-labelledby="album-1ff10a16-53f5-480c-ac47-9f807de70dcc">
-<a class="album-cover-link" href="https://suno.com/album/1ff10a16-53f5-480c-ac47-9f807de70dcc" target="_blank" rel="noopener noreferrer" data-song="🩸 THE COLOR OF CONFORMITY — Cover" aria-label="Listen to 🩸 THE COLOR OF CONFORMITY on Suno"><img src="https://cdn2.suno.ai/image_62f74f2f-2bb8-4bc9-b834-a46e495195fd.jpeg?width=360" alt="🩸 THE COLOR OF CONFORMITY album cover" width="360" height="360" loading="lazy" referrerpolicy="no-referrer"></a>
-<div class="eyebrow">Musical Album</div>
-<h2 id="album-1ff10a16-53f5-480c-ac47-9f807de70dcc">🩸 THE COLOR OF CONFORMITY</h2>
-<div class="album-count">3 songs</div>
-<a class="listen" href="https://suno.com/album/1ff10a16-53f5-480c-ac47-9f807de70dcc" target="_blank" rel="noopener noreferrer" data-song="🩸 THE COLOR OF CONFORMITY — Musical Album">Listen on Suno ↗</a>
-</section>
-<section class="report" aria-labelledby="album-ed0dcda8-167e-48ec-b06f-84170d8131ea">
-<a class="album-cover-link" href="https://suno.com/album/ed0dcda8-167e-48ec-b06f-84170d8131ea" target="_blank" rel="noopener noreferrer" data-song="🩸 THE PUZZLE BOX WITHOUT A PICTURE — Cover" aria-label="Listen to 🩸 THE PUZZLE BOX WITHOUT A PICTURE on Suno"><img src="https://cdn2.suno.ai/image_91ddc685-a8c5-451b-9f87-ed6180d24107.jpeg?width=360" alt="🩸 THE PUZZLE BOX WITHOUT A PICTURE album cover" width="360" height="360" loading="lazy" referrerpolicy="no-referrer"></a>
-<div class="eyebrow">Musical Album</div>
-<h2 id="album-ed0dcda8-167e-48ec-b06f-84170d8131ea">🩸 THE PUZZLE BOX WITHOUT A PICTURE</h2>
-<div class="album-count">3 songs</div>
-<p>Independent thinking and the search for one's own picture of existence.</p>
-<article class="track"><div><h3>Complete musical album</h3></div><a class="listen" href="https://suno.com/album/ed0dcda8-167e-48ec-b06f-84170d8131ea" target="_blank" rel="noopener noreferrer" data-song="THE PUZZLE BOX WITHOUT A PICTURE — Musical Album">Listen to the album on Suno ↗</a></article>
-</section>
-<section class="report" aria-labelledby="album-2ab85b2b-5070-41e5-90ba-b3e26d9d1d79">
-<a class="album-cover-link" href="https://suno.com/album/2ab85b2b-5070-41e5-90ba-b3e26d9d1d79" target="_blank" rel="noopener noreferrer" data-song="🎵 به‌به! چه حکومت خوبی! — Cover" aria-label="Listen to 🎵 به‌به! چه حکومت خوبی! on Suno"><img src="https://cdn2.suno.ai/image_d984dea2-9fc4-4107-8181-8dc92d49ce53.jpeg?width=360" alt="🎵 به‌به! چه حکومت خوبی! album cover" width="360" height="360" loading="lazy" referrerpolicy="no-referrer"></a>
-<div class="eyebrow">Musical Album</div>
-<h2 id="album-2ab85b2b-5070-41e5-90ba-b3e26d9d1d79">🎵 به‌به! چه حکومت خوبی!</h2>
-<div class="album-count">10 songs</div>
-<a class="listen" href="https://suno.com/album/2ab85b2b-5070-41e5-90ba-b3e26d9d1d79" target="_blank" rel="noopener noreferrer" data-song="🎵 به‌به! چه حکومت خوبی! — Musical Album">Listen on Suno ↗</a>
-</section>
-<section class="report" aria-labelledby="album-0a0bd40b-7231-4afc-98c6-1d68b04b9036">
-<a class="album-cover-link" href="https://suno.com/album/0a0bd40b-7231-4afc-98c6-1d68b04b9036" target="_blank" rel="noopener noreferrer" data-song="🩸 THE PIRATE SHIP AND THE CRUISE SHIP — Cover" aria-label="Listen to 🩸 THE PIRATE SHIP AND THE CRUISE SHIP on Suno"><img src="https://cdn2.suno.ai/image_316d0e2e-e78e-45d3-8fab-77f52419c619.jpeg?width=360" alt="🩸 THE PIRATE SHIP AND THE CRUISE SHIP album cover" width="360" height="360" loading="lazy" referrerpolicy="no-referrer"></a>
-<div class="eyebrow">Musical Album</div>
-<h2 id="album-0a0bd40b-7231-4afc-98c6-1d68b04b9036">🩸 THE PIRATE SHIP AND THE CRUISE SHIP</h2>
-<div class="album-count">3 songs</div>
-<p>Two ships, two philosophies of civilization.</p>
-<article class="track"><div><h3>Complete musical album</h3></div><a class="listen" href="https://suno.com/album/0a0bd40b-7231-4afc-98c6-1d68b04b9036" target="_blank" rel="noopener noreferrer" data-song="THE PIRATE SHIP AND THE CRUISE SHIP — Musical Album">Listen to the album on Suno ↗</a></article>
-</section>
-<section class="report" aria-labelledby="album-4b2551a3-3e66-4af6-86ec-8b3125a98e59">
-<a class="album-cover-link" href="https://suno.com/album/4b2551a3-3e66-4af6-86ec-8b3125a98e59" target="_blank" rel="noopener noreferrer" data-song="🩸 THE SHIP THAT FORGOT ITS PASSENGERS — Cover" aria-label="Listen to 🩸 THE SHIP THAT FORGOT ITS PASSENGERS on Suno"><img src="https://cdn2.suno.ai/image_d6e269b5-89e7-461b-8e67-7270d2350c48.jpeg?width=360" alt="🩸 THE SHIP THAT FORGOT ITS PASSENGERS album cover" width="360" height="360" loading="lazy" referrerpolicy="no-referrer"></a>
-<div class="eyebrow">Musical Album</div>
-<h2 id="album-4b2551a3-3e66-4af6-86ec-8b3125a98e59">🩸 THE SHIP THAT FORGOT ITS PASSENGERS</h2>
-<div class="album-count">3 songs</div>
-<a class="listen" href="https://suno.com/album/4b2551a3-3e66-4af6-86ec-8b3125a98e59" target="_blank" rel="noopener noreferrer" data-song="🩸 THE SHIP THAT FORGOT ITS PASSENGERS — Musical Album">Listen on Suno ↗</a>
-</section>
-</div>
 <h2 style="margin-top:48px">Musical collections and individual songs</h2>
 
 <section class="report" aria-labelledby="inventor-title">
