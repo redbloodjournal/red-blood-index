@@ -1,9 +1,9 @@
 {
   "label": "Most Clicked Reports",
-  "period": "2026-08-01 through yesterday (GA4 property time) • refreshed 2026-12-22 16:42 UTC",
+  "period": "2026-08-01 through yesterday (GA4 property time) • refreshed 2026-12-23 16:33 UTC",
   "source": "Google Analytics 4 outbound click events",
-  "updated_at": "2026-12-22T16:42:16.760065+00:00",
-  "total_report_clicks": 311,
+  "updated_at": "2026-12-23T16:33:35.556499+00:00",
+  "total_report_clicks": 315,
   "reports": [
     {
       "url": "https://redblood.win/p/1607-death-is-not-destruction-only",
@@ -14,16 +14,16 @@
       "clicks": 9
     },
     {
-      "url": "https://redblood.win/p/1272-the-disappearing-independent",
-      "clicks": 7
+      "url": "https://redblood.win/p/1080-the-purpose-protocol",
+      "clicks": 8
     },
     {
-      "url": "https://redblood.win/p/1080-the-purpose-protocol",
-      "clicks": 6
+      "url": "https://redblood.win/p/1272-the-disappearing-independent",
+      "clicks": 8
     },
     {
       "url": "https://redblood.win/p/1302-the-blood-label-illusion-part",
-      "clicks": 5
+      "clicks": 6
     },
     {
       "url": "https://redblood.win/p/1714-the-never-ending-journey-of",
