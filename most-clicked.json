@@ -1,9 +1,9 @@
 {
   "label": "Most Clicked Reports",
-  "period": "2026-08-01 through yesterday (GA4 property time) • refreshed 2026-12-23 16:33 UTC",
+  "period": "2026-08-01 through yesterday (GA4 property time) • refreshed 2026-12-24 16:27 UTC",
   "source": "Google Analytics 4 outbound click events",
-  "updated_at": "2026-12-23T16:33:35.556499+00:00",
-  "total_report_clicks": 315,
+  "updated_at": "2026-12-24T16:27:16.113862+00:00",
+  "total_report_clicks": 316,
   "reports": [
     {
       "url": "https://redblood.win/p/1607-death-is-not-destruction-only",
@@ -679,6 +679,10 @@
     },
     {
       "url": "https://redblood.win/p/the-individual-who-no-longer-needs",
+      "clicks": 1
+    },
+    {
+      "url": "https://redblood.win/p/the-instinct-that-crosses-the-street",
       "clicks": 1
     },
     {
