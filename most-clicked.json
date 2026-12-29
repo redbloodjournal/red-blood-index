@@ -1,8 +1,8 @@
 {
   "label": "Most Clicked Reports",
-  "period": "2026-08-01 through yesterday (GA4 property time) • refreshed 2026-12-28 19:58 UTC",
+  "period": "2026-08-01 through yesterday (GA4 property time) • refreshed 2026-12-29 17:11 UTC",
   "source": "Google Analytics 4 outbound click events",
-  "updated_at": "2026-12-28T19:58:49.237227+00:00",
+  "updated_at": "2026-12-29T17:11:49.553376+00:00",
   "total_report_clicks": 317,
   "reports": [
     {
