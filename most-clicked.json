@@ -1,9 +1,9 @@
 {
   "label": "Most Clicked Reports",
-  "period": "2026-08-01 through yesterday (GA4 property time) • refreshed 2026-12-30 16:57 UTC",
+  "period": "2026-08-01 through yesterday (GA4 property time) • refreshed 2026-12-31 17:08 UTC",
   "source": "Google Analytics 4 outbound click events",
-  "updated_at": "2026-12-30T16:57:58.683252+00:00",
-  "total_report_clicks": 317,
+  "updated_at": "2026-12-31T17:08:36.613247+00:00",
+  "total_report_clicks": 318,
   "reports": [
     {
       "url": "https://redblood.win/p/1607-death-is-not-destruction-only",
@@ -751,6 +751,10 @@
     },
     {
       "url": "https://redblood.win/p/the-time-traveler",
+      "clicks": 1
+    },
+    {
+      "url": "https://redblood.win/p/the-two-subjects-you-are-not-supposed",
       "clicks": 1
     },
     {
